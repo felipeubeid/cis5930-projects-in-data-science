@@ -1,0 +1,7 @@
+,exact,exact,valid,valid,mode,mode,player,player,seasons,seasons,filters,filters,seconds,seconds
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+setting,,,,,,,,,,,,,,
+"gpt-oss-120b, strict schema, full prompt (ours)",83.33,,100.0,,100.0,,100.0,,100.0,,83.33,,13.04,
+"gpt-oss-120b, strict schema, short prompt",73.33,,100.0,,100.0,,100.0,,96.67,,76.67,,11.93,
+"gpt-oss-20b, strict schema, full prompt",83.33,,100.0,,100.0,,100.0,,100.0,,83.33,,19.97,
+"qwen3.8-27b, JSON mode, full prompt",90.0,,100.0,,100.0,,96.67,,100.0,,93.33,,2.71,

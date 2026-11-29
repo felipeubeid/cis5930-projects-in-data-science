@@ -1,0 +1,17 @@
+# Secrets: never commit
+.env
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# macOS
+.DS_Store
+
+# Report (LaTeX source and PDF, kept out of the repo)
+report/
+
+
+# Data (SofaScore, not openly licensed): rebuild it with the scripts in src/
+data/

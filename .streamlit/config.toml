@@ -1,0 +1,11 @@
+# Look of the web page (app.py)
+[theme]
+base = "light"
+primaryColor = "#2563EB"            # blue: buttons, links, focus, chat input
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F6FB" # sidebar, table header, user messages
+textColor = "#1F2937"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
