@@ -8,7 +8,7 @@ similarity model compares players on that table.
 ## Quick start
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt   # just the app; requirements-dev.txt has everything
 cp .env.example .env        # then put your free Groq key in .env (https://console.groq.com/keys)
 python -m src.recommend     # ask in plain English in the terminal; type quit to stop
 streamlit run app.py        # or the same thing as a web page in your browser
@@ -21,8 +21,8 @@ streamlit run app.py        # or the same thing as a web page in your browser
 > players who score as many goals as Mbappé
 ```
 
-The data must be downloaded first (steps 1–3 below). It isn't in this repository because
-SofaScore's data isn't openly licensed.
+The final table, `data/processed/player_dataset.csv.gz`, is included so the app runs right
+away. Steps 1–3 below rebuild or update it.
 
 ## Workflow
 
@@ -48,7 +48,7 @@ Settings (seasons, leagues) are at the top of `src/scrape_stats.py`.
 From the project folder:
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # scraping, evaluation and tests too
 
 python -m src.scrape_stats
 python -m src.scrape_player_details
@@ -164,8 +164,11 @@ the AI summary for each question, example questions in the sidebar, and "New con
 to start over. It uses `run_turn()` from `src/recommend.py`, so the terminal and the page
 always give the same results; only the display differs.
 
-The data isn't in this repository (SofaScore's data isn't openly licensed), so run steps 1–3
-first to build `data/processed/player_dataset.csv.gz` on your computer.
+This repository is private because SofaScore's data isn't openly licensed. It includes only
+the final table, which the app needs, not the raw downloads.
+
+To put it online (Streamlit Community Cloud, free): create an app pointing at `app.py` and add
+`GROQ_API_KEY = "..."` under the app's Settings → Secrets. Never commit `.env`.
 
 ## Evaluation and report
 

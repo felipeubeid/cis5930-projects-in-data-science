@@ -17,7 +17,7 @@ from groq import Groq, GroqError
 from src.recommend import ask_groq, run_turn
 from src.similarity import build_model, load_dataset
 
-st.set_page_config(page_title="Player Similarity", layout="wide")
+st.set_page_config(page_title="StyleScout", layout="wide")
 
 EXAMPLES = ["Players like Rodri under 25", "Cheap strikers who are good in the air",
             "Top scorers per 90 last season", "Players like Saka in the Champions League"]
@@ -119,7 +119,7 @@ def show(turn: dict) -> None:
     st.markdown(turn["summary"])
 
 
-st.title("Player Similarity")
+st.title("StyleScout")
 st.caption("Find players by playing style or by stats in the top 5 European leagues, "
            "2022/23 to 2026/27 (SofaScore data). Ask in plain English, and follow up with "
            "changes such as “Same but cheaper”.")

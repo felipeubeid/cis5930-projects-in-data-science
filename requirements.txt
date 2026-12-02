@@ -1,9 +1,5 @@
-ScraperFC==4.5.0
+# The app (Streamlit) and the terminal search. Streamlit Cloud installs this file.
 pandas>=2.2
-tqdm>=4.66
 groq>=1.0
 python-dotenv>=1.0
 streamlit>=1.50
-scikit-learn>=1.4   # evaluation only (PCA baselines)
-matplotlib>=3.8    # evaluation figures only
-pytest>=8.0

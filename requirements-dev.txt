@@ -1,0 +1,7 @@
+# Everything else: downloading the data, the evaluation and the tests.
+-r requirements.txt
+ScraperFC==4.5.0
+tqdm>=4.66
+scikit-learn>=1.4   # evaluation only (PCA baselines)
+matplotlib>=3.8    # evaluation figures only
+pytest>=8.0
