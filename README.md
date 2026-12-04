@@ -172,6 +172,7 @@ first to build `data/processed/player_dataset.csv.gz` on your computer.
 ```bash
 python -m eval.evaluate       # all numbers of the report's evaluation -> eval/results/*.csv (~5 min)
 python -m eval.figures        # the report's figures -> eval/figures/*.pdf
+python -m eval.efficiency     # time and memory of every method -> eval/results/efficiency_methods.csv
 python -m eval.parser_eval --runs 1   # AI parser accuracy (needs GROQ_API_KEY) -> eval/results/parser*.csv
                                      # Groq's free tier allows about one run a day: if it stops on
                                      # the daily limit, run it again later and it continues
